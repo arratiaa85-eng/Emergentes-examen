@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Appointments</h2>
+
+<a href="/appointments/create" class="btn btn-primary mb-3">New</a>
+
+<table class="table table-striped">
+
+<tr>
+<th>ID</th><th>Date</th><th>Time</th><th>Doctor</th><th>Patient</th>
+</tr>
+
+{% for a in appts %}
+<tr>
+<td>{{ a.id }}</td>
+<td>{{ a.date }}</td>
+<td>{{ a.time }}</td>
+<td>{{ a.doctor.name }}</td>
+<td>{{ a.patient.name }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+{% endblock %}

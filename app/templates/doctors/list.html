@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>👨‍⚕️ Médicos</h2>
+
+<a href="/doctors/create" class="btn btn-primary mb-3">+ Nuevo Médico</a>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Especialidad</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        {% for d in doctors %}
+        <tr>
+            <td>{{ d.id }}</td>
+            <td>{{ d.nombre }}</td>
+            <td>{{ d.especialidad }}</td>
+            <td>
+                <a href="/doctors/edit/{{ d.id }}" class="btn btn-warning btn-sm">Editar</a>
+                <a href="/doctors/delete/{{ d.id }}" class="btn btn-danger btn-sm">Eliminar</a>
+            </td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+{% endblock %}

@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>📅 Nueva Cita</h2>
+
+<form method="POST">
+    {{ form.hidden_tag() }}
+
+    <div class="mb-3">
+        {{ form.fecha.label }}
+        {{ form.fecha(class="form-control") }}
+    </div>
+
+    <div class="mb-3">
+        {{ form.hora.label }}
+        {{ form.hora(class="form-control") }}
+    </div>
+
+    <div class="mb-3">
+        {{ form.doctor_id.label }}
+        {{ form.doctor_id(class="form-select") }}
+    </div>
+
+    <div class="mb-3">
+        {{ form.patient_id.label }}
+        {{ form.patient_id(class="form-select") }}
+    </div>
+
+    {{ form.submit(class="btn btn-primary") }}
+</form>
+
+{% endblock %}

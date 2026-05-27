@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Patients</h2>
+
+<a href="/patients/create" class="btn btn-success mb-3">New</a>
+
+<table class="table">
+<tr>
+<th>ID</th><th>Name</th><th>Phone</th>
+</tr>
+
+{% for p in patients %}
+<tr>
+<td>{{ p.id }}</td>
+<td>{{ p.name }}</td>
+<td>{{ p.phone }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+{% endblock %}

@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2 class="mb-4">🏥 Panel HealthFlow</h2>
+
+<div class="row">
+
+    <div class="col-md-4">
+        <div class="card p-3 shadow">
+            <h4>👨‍⚕️ Médicos</h4>
+            <a href="/doctors" class="btn btn-primary mt-2">Ver</a>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card p-3 shadow">
+            <h4>🧑‍🦱 Pacientes</h4>
+            <a href="/patients" class="btn btn-success mt-2">Ver</a>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card p-3 shadow">
+            <h4>📅 Citas</h4>
+            <a href="/appointments" class="btn btn-warning mt-2">Ver</a>
+        </div>
+    </div>
+
+</div>
+
+{% endblock %}
